@@ -1,0 +1,41 @@
+# Environments, caches and local configuration
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# Package output
+*.egg-info/
+dist/
+build/
+
+# Local checkpoints, data and runs
+checkpoints/
+weights/
+data/
+datasets/
+outputs/
+runs/
+wandb/
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.mat
+*.pkl
+*.zip
